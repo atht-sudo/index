@@ -1,1 +1,1310 @@
-Hacked By Anivia AnkaTean TurkHackTeam
+<!doctype html>
+<html lang="tr">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="https://i.hizliresim.com/mmmwmdup.png">
+  <title>Hacked By Anivia ANKA TEAM | TurkHackTeam</title>
+  <style>
+    * {
+      box-sizing: border-box
+    }
+
+    body {
+      margin: 0;
+      background: #190303;
+      color: #f5eeee;
+      font: 15px monospace;
+      min-height: 100vh
+    }
+
+    canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none
+    }
+
+    header,
+    main,
+    footer {
+      position: relative
+    }
+
+    header {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px;
+      gap: 20px
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    a:hover {
+      color: #ff3344
+    }
+
+    .logo {
+      color: #ff2639;
+      font-weight: bold
+    }
+
+    main {
+      min-height: 78vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 30px 20px
+    }
+
+    .tag {
+      border: 1px solid #702029;
+      color: #ef6971;
+      padding: 8px 15px;
+      font-size: 12px;
+      letter-spacing: 2px
+    }
+
+    h1 {
+      margin: 38px 0 20px;
+      width: min(800px, 95vw);
+      line-height: 0
+    }
+
+    h1 svg {
+      width: 100%;
+      height: auto;
+      filter: drop-shadow(0 8px 0 #42090d)
+    }
+
+    h1:hover {
+      animation: glitch .18s infinite alternate
+    }
+
+    @keyframes glitch {
+      to {
+        transform: translate(3px, -2px);
+        filter: drop-shadow(-5px 0 red)
+      }
+    }
+
+    h2 {
+      font-size: clamp(18px, 3vw, 29px);
+      font-weight: normal;
+      margin: 15px 0
+    }
+
+    p {
+      color: #c4a3a3;
+      line-height: 1.7
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 20px
+    }
+
+    button {
+      font: inherit;
+      color: white;
+      background: #d80c20;
+      border: 1px solid #ff2639;
+      padding: 12px 20px;
+      cursor: pointer
+    }
+
+    button.secondary {
+      background: #351012;
+      border-color: #713139
+    }
+
+    button:hover {
+      filter: brightness(1.3)
+    }
+
+    #terminal {
+      width: min(620px, 100%);
+      text-align: left;
+      background: #100304;
+      border: 1px solid #702029;
+      padding: 18px;
+      margin-top: 15px
+    }
+
+    #output {
+      white-space: pre-wrap;
+      max-height: 180px;
+      overflow: auto;
+      color: #efb4b4
+    }
+
+    input {
+      background: transparent;
+      border: 0;
+      color: white;
+      font: inherit;
+      outline: none;
+      width: 75%
+    }
+
+    footer {
+      text-align: center;
+      color: #a66b6b;
+      font-size: 12px;
+      padding: 20px
+    }
+
+    .blink {
+      animation: blink 1s steps(1) infinite
+    }
+
+    @keyframes blink {
+      50% {
+        opacity: 0
+      }
+    }
+
+    @media(max-width:600px) {
+      header {
+        flex-direction: column
+      }
+
+      nav {
+        gap: 12px
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      * {
+        animation: none !important
+      }
+    }
+
+    .teamlogo img {
+      width: 100px;
+      max-height: 100px;
+      object-fit: contain;
+      margin-bottom: 18px
+    }
+
+    h1 {
+      width: min(900px, 94vw)
+    }
+
+    main {
+      min-height: 76vh
+    }
+
+    footer {
+      position: relative
+    }
+
+    @media(max-width:600px) {
+      .teamlogo img {
+        width: 75px
+      }
+
+      h1 {
+        margin: 25px 0
+      }
+
+      main {
+        min-height: 70vh
+      }
+    }
+
+    :root {
+      --px: 0;
+      --py: 0
+    }
+
+    body {
+      overflow-x: hidden;
+      background: radial-gradient(ellipse at 50% 40%, #290507, #190303 65%)
+    }
+
+    #pixels {
+      inset: -20px;
+      width: calc(100% + 40px);
+      height: calc(100% + 40px);
+      transform: translate(calc(var(--px)*-14px), calc(var(--py)*-14px))
+    }
+
+    .teamlogo,
+    .tag,
+    h1,
+    h2,
+    #about,
+    .credit {
+      position: relative;
+      translate: calc(var(--px)*12px) calc(var(--py)*8px)
+    }
+
+    h1 {
+      translate: calc(var(--px)*22px) calc(var(--py)*14px);
+      animation: reveal .9s ease-out
+    }
+
+    .credit {
+      color: #ff5965;
+      letter-spacing: 3px;
+      font-size: clamp(16px, 3vw, 24px);
+      margin: 8px 0 18px;
+      text-shadow: 0 0 18px #a20b1b
+    }
+
+    #terminal {
+      margin-top: 0;
+      box-shadow: 0 0 24px #b00b181f;
+      position: relative
+    }
+
+    #terminal:before {
+      content: 'ANKA TEAM // ROOT TERMINAL';
+      display: block;
+      color: #ff5965;
+      border-bottom: 1px solid #702029;
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+      font-size: 11px;
+      letter-spacing: 2px
+    }
+
+    body:after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background: repeating-linear-gradient(transparent 0 3px, #0002 3px 4px);
+      z-index: 5
+    }
+
+    @keyframes reveal {
+      from {
+        opacity: 0;
+        scale: .96
+      }
+
+      to {
+        opacity: 1;
+        scale: 1
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+
+      #pixels,
+      .teamlogo,
+      .tag,
+      h1,
+      h2,
+      #about,
+      .credit {
+        translate: none;
+        transform: none
+      }
+    }
+
+    #output {
+      height: 145px;
+      overflow: auto;
+      line-height: 1.55
+    }
+
+    #cmd:after {
+      content: "▊";
+      color: #ff5965;
+      animation: blink 1s steps(1) infinite
+    }
+
+    #cmd input {
+      width: 60%;
+      caret-color: #ff5965
+    }
+
+    #terminal {
+      width: min(560px, 100%);
+      padding: 0;
+      background: #0d0c0e;
+      border: 1px solid #493438;
+      border-radius: 9px;
+      overflow: hidden;
+      box-shadow: 0 18px 50px #0008;
+      text-align: left;
+      font-size: 12px;
+      translate: calc(var(--px)*5px) calc(var(--py)*4px)
+    }
+
+    #terminal:before {
+      display: none
+    }
+
+    .termbar {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      background: #20191c;
+      padding: 11px 13px;
+      border-bottom: 1px solid #38292d;
+      color: #b7a7aa
+    }
+
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #69464c
+    }
+
+    .dot:first-child {
+      background: #ed4b59
+    }
+
+    .termname {
+      flex: 1;
+      text-align: center;
+      letter-spacing: .5px
+    }
+
+    .termstatus {
+      color: #9bc4a1;
+      font-size: 10px
+    }
+
+    #output {
+      height: 132px;
+      padding: 12px 15px 0;
+      line-height: 1.65;
+      color: #c9c4c7;
+      scrollbar-width: thin;
+      scrollbar-color: #51343a transparent;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere
+    }
+
+    .termline {
+      display: block
+    }
+
+    .termline.ok {
+      color: #a5c8a8
+    }
+
+    .termline.accent {
+      color: #ff7180
+    }
+
+    .termline.muted {
+      color: #93868c
+    }
+
+    #cmd {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 15px 12px;
+      margin: 0
+    }
+
+    #cmd .logo {
+      color: #ed6374;
+      white-space: nowrap
+    }
+
+    #cmd input {
+      flex: 1;
+      min-width: 0;
+      width: auto
+    }
+
+    #cmd:after {
+      content: none
+    }
+
+    .termfooter {
+      border-top: 1px solid #30252a;
+      padding: 7px 13px;
+      color: #9b858d;
+      display: flex;
+      justify-content: space-between;
+      font-size: 10px
+    }
+
+    .termcursor {
+      display: inline-block;
+      color: #ff7180;
+      animation: blink 1s steps(1) infinite
+    }
+
+    @media(max-width:600px) {
+      #terminal {
+        font-size: 11px
+      }
+
+      #output {
+        height: 125px
+      }
+
+      .termbar {
+        padding: 9px
+      }
+
+      .termfooter {
+        font-size: 9px
+      }
+    }
+
+    #backdrop {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 0;
+      background: #190303
+    }
+
+    .bgslide {
+      position: absolute;
+      inset: -45px;
+      background-position: center;
+      background-size: cover;
+      opacity: 0;
+      transition: opacity 1.8s ease;
+      transform: translate(calc(var(--px)*-26px), calc(var(--py)*-20px)) scale(1.06);
+      filter: grayscale(.45) saturate(.8)
+    }
+
+    .bgslide.active {
+      opacity: .85
+    }
+
+    #backdrop:after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at center, #190303aa, #19030355 65%, #100203b0), linear-gradient(0deg, #190303bb, transparent 50%, #19030377);
+      mix-blend-mode: normal
+    }
+
+    #pixels {
+      z-index: 1
+    }
+
+    #network {
+      z-index: 2
+    }
+
+    header,
+    main,
+    footer {
+      z-index: 3
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      .bgslide {
+        transform: none;
+        transition: none
+      }
+    }
+
+    /* CRIMSON EDITION */
+    #boot {
+      position: fixed;
+      inset: 0;
+      z-index: 20;
+      background: #090305;
+      display: grid;
+      place-content: center;
+      padding: 24px;
+      color: #ff6677;
+      transition: opacity .65s, visibility .65s
+    }
+
+    #boot.done {
+      opacity: 0;
+      visibility: hidden
+    }
+
+    #boot pre {
+      font: 13px/1.9 monospace;
+      white-space: pre-wrap
+    }
+
+    #boottrack {
+      height: 3px;
+      background: #361019
+    }
+
+    #boottrack i {
+      display: block;
+      height: 100%;
+      background: #ff344e;
+      animation: load 2s linear forwards
+    }
+
+    @keyframes load {
+      from {
+        width: 0
+      }
+
+      to {
+        width: 100%
+      }
+    }
+
+    #halo {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), #ff173526, transparent 260px)
+    }
+
+    #backdrop .bgslide {
+      transform: translate(calc(var(--px)*-30px), calc(var(--py)*-23px)) scale(var(--zoom, 1.08));
+      transition: opacity 1.8s ease, transform 1s ease-out
+    }
+
+    #backdrop .bgslide.active {
+      --zoom: 1.16
+    }
+
+    header {
+      border-bottom: 1px solid #ff536326
+    }
+
+    main {
+      perspective: 1000px;
+      min-height: 80vh
+    }
+
+    h1 {
+      margin: 24px 0 14px;
+      transform: rotateY(calc(var(--px)*4deg)) rotateX(calc(var(--py)*-3deg));
+    }
+
+    h1 svg {
+      filter: drop-shadow(0 5px 0 #8a2835) drop-shadow(0 10px 0 #390b13) drop-shadow(0 0 22px #ff23333b)
+    }
+
+    h1 svg rect {
+      animation: pixelIn .8s both;
+      animation-delay: var(--delay, 0ms)
+    }
+
+    @keyframes pixelIn {
+      from {
+        opacity: 0;
+        transform: translateY(-3px)
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0)
+      }
+    }
+
+    h1:hover {
+      animation: none
+    }
+
+    h1:hover svg {
+      filter: drop-shadow(3px 0 #f24) drop-shadow(-3px 0 #45b7b7)
+    }
+
+    .credit {
+      font-weight: bold;
+      letter-spacing: 4px;
+      text-shadow: 0 0 22px #ff244f80;
+      position: relative
+    }
+
+    .credit:after {
+      content: '';
+      display: block;
+      height: 1px;
+      margin: 9px auto;
+      width: 75%;
+      background: linear-gradient(90deg, transparent, #ff5265, transparent)
+    }
+
+    #terminal {
+      width: min(600px, 100%);
+      background: #0b0a0dee;
+      border-color: #69404a;
+      backdrop-filter: blur(12px);
+      transform: rotateY(calc(var(--px)*2deg));
+      box-shadow: 0 24px 70px #000a
+    }
+
+    #output {
+      height: 190px;
+      padding: 13px 16px;
+      font-size: 12px
+    }
+
+    .fetch {
+      display: grid;
+      grid-template-columns: 100px 1fr;
+      gap: 16px;
+      align-items: center;
+      margin: 7px 0 10px
+    }
+
+    .fetch svg {
+      width: 100%;
+      height: auto
+    }
+
+    .fetch b {
+      color: #ff6378
+    }
+
+    .fetch div {
+      line-height: 1.65
+    }
+
+    .swatches {
+      display: flex;
+      gap: 4px;
+      margin-top: 7px
+    }
+
+    .swatches i {
+      width: 13px;
+      height: 9px;
+      background: var(--c)
+    }
+
+    .dot:nth-child(2) {
+      background: #e0ad58
+    }
+
+    .dot:nth-child(3) {
+      background: #61b889
+    }
+
+    .termfooter {
+      align-items: center
+    }
+
+    #meter {
+      display: flex;
+      align-items: center;
+      gap: 2px;
+      height: 16px
+    }
+
+    #meter i {
+      width: 3px;
+      height: 3px;
+      background: #ff5268;
+      transition: height .12s
+    }
+
+    #cursorRing {
+      position: fixed;
+      z-index: 8;
+      pointer-events: none;
+      width: 24px;
+      height: 24px;
+      border: 1px solid #ff526899;
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      opacity: 0
+    }
+
+    body:has(a:hover) #cursorRing {
+      width: 36px;
+      height: 36px
+    }
+
+    footer {
+      letter-spacing: 1px
+    }
+
+    .edition {
+      color: #ff7180;
+      font-size: 10px;
+      letter-spacing: 4px;
+      margin: 0 0 10px
+    }
+
+    .teamlogo img {
+      filter: drop-shadow(0 0 16px #ff304b55)
+    }
+
+    @media(max-width:600px) {
+      #output {
+        height: 180px;
+        font-size: 11px
+      }
+
+      .fetch {
+        grid-template-columns: 65px 1fr;
+        gap: 9px
+      }
+
+      header {
+        padding: 16px
+      }
+
+      main {
+        padding: 20px 15px
+      }
+
+      #cursorRing {
+        display: none
+      }
+
+      h1 {
+        margin: 20px 0 12px
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      #boot {
+        display: none
+      }
+
+      #terminal,
+      h1,
+      #backdrop .bgslide {
+        transform: none !important;
+        translate: none !important
+      }
+
+      #halo,
+      #cursorRing {
+        display: none
+      }
+    }
+
+    #messageText {
+      width: min(720px, 94%);
+      margin: 14px auto 10px;
+      font-size: clamp(15px, 2.1vw, 22px);
+      line-height: 1.55;
+      letter-spacing: .025em;
+      text-align: center;
+      color: #fff;
+      text-shadow: 0 0 14px #ff304b88;
+      overflow-wrap: anywhere;
+      transition: opacity .45s, transform .45s;
+      white-space: pre-line
+    }
+
+    #messageText.fade {
+      opacity: 0;
+      transform: translateY(5px)
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      #messageText {
+        transition: none
+      }
+    }
+
+    #terminal {
+      width: min(510px, 96%);
+      border-radius: 3px;
+      border: 1px solid #6c2635;
+      background: #09090bf5;
+      box-shadow: 0 0 22px #ff18351c;
+      border-left: 3px solid #f33249
+    }
+
+    #terminal .termbar {
+      background: #160b10;
+      padding: 6px 10px;
+      min-height: 0
+    }
+
+    #terminal #output {
+      height: 112px;
+      overflow: hidden;
+      padding: 7px 10px;
+      font: 12px/1.5 monospace;
+      scroll-behavior: auto
+    }
+
+    #terminal .termline {
+      display: block;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      margin: 0
+    }
+
+    #terminal .accent {
+      color: #ff5268
+    }
+
+    #terminal .ok {
+      color: #a6cba8
+    }
+
+    #terminal .muted {
+      color: #bcb2b6
+    }
+
+    #terminal .termfooter {
+      padding: 4px 10px;
+      font-size: 9px
+    }
+
+    #cmd {
+      display: none
+    }
+
+    #output .typing:after {
+      content: '▊';
+      color: #ff4058;
+      animation: termBlink .8s steps(1) infinite
+    }
+
+    @keyframes termBlink {
+      50% {
+        opacity: 0
+      }
+    }
+
+    @media(max-width:600px) {
+      #terminal #output {
+        height: 100px;
+        font-size: 11px
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      #output .typing:after {
+        animation: none
+      }
+    }
+
+    /* Çoklu logo: eşit ölçü, tek sıra, mobilde esnek küçülme */
+    .logo-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: nowrap;
+      gap: clamp(6px, 2vw, 20px);
+      width: min(100%, 760px);
+      margin: 0 auto 18px;
+    }
+
+    .logo-row .logo-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 1 150px;
+      min-width: 0;
+      aspect-ratio: 1;
+      transition: filter .25s, transform .25s;
+    }
+
+    .logo-row .logo-item img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      max-height: none;
+      object-fit: contain;
+      margin: 0;
+    }
+
+    .logo-row .logo-item:hover {
+      transform: translateY(-3px);
+      filter: brightness(1.2);
+    }
+
+    @media(max-width:600px) {
+      .logo-row .logo-item {
+        flex-basis: 75px;
+      }
+    }
+  </style><audio id="music" loop autoplay preload="auto" src="https://mp3tourl.com/audio/1786837836081-f7346893-e757-4cc9-ad2a-e9b754b8b4fe.mp3"></audio>
+  <!-- Arka plan slider: asagidaki 3 background-image URL adresini degistirebilirsiniz. -->
+  <div id="boot" aria-hidden="true">
+    <div>
+      <pre id="boottext">Hacked By Anivia Anka TEAM | TURKHACKTEAM</pre>
+      <div id="boottrack">
+        <i></i>
+      </div>
+    </div>
+  </div>
+  <div id="halo"></div>
+  <div id="cursorRing"></div>
+  <div id="backdrop" aria-hidden="true">
+    <div class="bgslide active" style="background-image:url(https://i.hizliresim.com/bair5yqv.png)"></div>
+    <div class="bgslide" style="background-image:url(https://i.hizliresim.com/fcitcgfb.png)"></div>
+    <div class="bgslide" style="background-image:url(https://i.hizliresim.com/3rfroq9b.png)"></div>
+  </div>
+  <canvas id="pixels"></canvas>
+  <canvas id="network" aria-hidden="true"></canvas>
+  <header>
+    <a class="logo" href="#"> Hacked By Anivia Anka TEAM | TURKHACKTEAM</a>
+    <nav>
+      <a href="#home">Ana Sayfa</a>
+      <a href="https://www.turkhackteam.org/" target="_blank" rel="noopener">Forum</a>
+      <a href="https://x.com/ankateamresmi" target="_blank" rel="noopener">X</a>
+    </nav>
+    <span class="logo">● ONLINE</span>
+  </header>
+  <main id="home">
+    <!-- LOGOLAR: Yeni logo eklemek için aşağıdaki a satırını çoğalt ve src adresini değiştir. -->
+    <div class="teamlogo logo-row">
+         <a class="logo-item" href="https://www.turkhackteam.org/" target="_blank" rel="noopener">
+        <img src="https://www.olkando.com/gorsel/2024/02/yuvarlak-turk-bayragi-tc-bayrak.png" alt="TurkHackTeam">
+      </a>
+       <a class="logo-item" href="https://www.turkhackteam.org/" target="_blank" rel="noopener">
+        <img src="https://i.imgur.com/jzuC2kZ.png" alt="TurkHackTeam">
+      </a>
+      <a class="logo-item" href="https://www.turkhackteam.org/" target="_blank" rel="noopener">
+        <img src="https://i.hizliresim.com/7lpwwia2.png" alt="TurkHackTeam">
+      </a>
+      
+       <a class="logo-item" href="https://www.turkhackteam.org/" target="_blank" rel="noopener">
+        <img src="https://resmim.net/cdn/2026/11/17/HKyOIT.png" alt="TurkHackTeam">
+      </a>
+      <!-- <a class="logo-item" href="#"><img src="LOGO_2_URL" alt="Logo 2"></a> -->
+      <!-- <a class="logo-item" href="#"><img src="LOGO_3_URL" alt="Logo 3"></a> -->
+      <!-- <a class="logo-item" href="#"><img src="LOGO_4_URL" alt="Logo 4"></a> -->
+    </div>
+    <div class="edition">Ne Mutlu Türk'üm Diyene!</div>
+    <div class="tag">TURKHACKTEAM // ANKA TEAM</div>
+    <h1 aria-label="ANKA TEAM">
+      <svg id="word" viewBox="0 0 53.1 7.1" xmlns="http://www.w3.org/2000/svg">
+      </svg>
+    </h1>
+    <h2 id="messageText">
+      <span id="slogan">İSTEDİĞİMİZ ZAMAN, İSTEDİĞİMİZ YERDE!</span>
+    </h2>
+    <p id="about">VETERAN7 · ZORROKİN · B0YNER <br>We are wherever we want, whenever we want </p>
+    <div class="credit">Hacked By Anivia</div>
+    <section id="terminal">
+      <div class="termbar">
+        <i class="dot"></i>
+        <i class="dot"></i>
+        <i class="dot"></i>
+        <span class="termname">ANIVIA // ROOT</span>
+        <span class="termstatus">● ACTIVE</span>
+      </div>
+      <div id="output"></div>
+      <form id="cmd">
+        <span class="logo">root@anka:~$ </span>
+        <input id="entry" autocomplete="off" aria-label="Terminal komutu">
+      </form>
+      <div class="termfooter">
+        <span>ANKA / ANIVIA</span>
+        <span id="meter" aria-label="Ses göstergesi"></span>
+        <span>LOCAL SESSION · UTF-8</span>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a href="https://x.com/ankateamresmi" target="_blank" rel="noopener">X.COM/ANKATEAMRESMI</a> · <span id="clock"></span>
+  </footer>
+  <script>
+    const letters = {
+      N: ["10001", "11001", "11001", "10101", "10011", "10011", "10001"],
+      T: ["11111", "00100", "00100", "00100", "00100", "00100", "00100"],
+      M: ["10001", "11011", "10101", "10101", "10001", "10001", "10001"],
+      H: ['10001', '10001', '10001', '11111', '10001', '10001', '10001'],
+      A: ['01110', '11011', '10001', '11111', '10001', '10001', '10001'],
+      C: ['01111', '11000', '10000', '10000', '10000', '11000', '01111'],
+      K: ['10001', '10010', '10100', '11000', '10100', '10010', '10001'],
+      E: ['11111', '10000', '10000', '11110', '10000', '10000', '11111'],
+      R: ['11110', '10001', '10001', '11110', '10100', '10010', '10001']
+    };
+    const svg = document.querySelector('#word');
+    [...'ANKA TEAM'].forEach((l, i) => (letters[l] || []).forEach((r, y) => [...r].forEach((v, x) => {
+      if (v === '1') {
+        let e = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+        e.setAttribute('x', i * 6 + x);
+        e.setAttribute('y', y);
+        e.setAttribute('width', 1.01);
+        e.setAttribute('height', 1.01);
+        e.setAttribute('fill', ['#fff', '#fff', '#eee', '#ddd', '#ddd', '#ccc', '#bbb'][y]);
+        e.style.setProperty("--delay", `${i*45+x*15+y*12}ms`);
+        svg.append(e)
+      }
+    })));
+    const c = document.querySelector('#pixels'),
+      ctx = c.getContext('2d');
+    let dots = [];
+
+    function resize() {
+      c.width = innerWidth;
+      c.height = innerHeight;
+      dots = [];
+      for (let x = 0; x < c.width; x += 12)
+        for (let y = 0; y < c.height; y += 12) {
+          let edge = Math.min(x, c.width - x) / c.width,
+            bottom = y / c.height;
+          let p = .008 + .32 * Math.pow(bottom, 9) + .22 * Math.exp(-edge * 19);
+          if (Math.random() < p) dots.push([x, y, Math.random(), Math.random() * 6.28])
+        }
+    }
+
+    function draw(t) {
+      ctx.clearRect(0, 0, c.width, c.height);
+      dots.forEach(([x, y, a, b]) => {
+        ctx.fillStyle = `rgba(255,12,32,${(.15+a*.65)*(.65+.35*Math.sin(t/900+b))})`;
+        ctx.fillRect(x + Math.sin(t / 1700 + b) * 3, y + Math.cos(t / 2100 + b) * 3, 8, 8)
+      });
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) requestAnimationFrame(draw)
+    }
+    addEventListener('resize', resize);
+    resize();
+    requestAnimationFrame(draw);
+    const term = document.querySelector('#terminal'),
+      out = document.querySelector('#output'),
+      entry = document.querySelector('#entry');
+    const music = document.querySelector('#music');
+
+    function startMusic() {
+      music.play().then(() => {
+        document.removeEventListener('pointerdown', startMusic);
+        document.removeEventListener('keydown', startMusic)
+      }).catch(() => {})
+    }
+    document.addEventListener('pointerdown', startMusic);
+    document.addEventListener('keydown', startMusic);
+    startMusic();
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    let px = 0,
+      py = 0,
+      tx = 0,
+      ty = 0;
+    addEventListener('pointermove', e => {
+      tx = (e.clientX / innerWidth - .5) * 2;
+      ty = (e.clientY / innerHeight - .5) * 2
+    });
+    addEventListener('pointerleave', () => {
+      tx = ty = 0
+    });
+
+    function parallax() {
+      if (!reduced.matches) {
+        px += (tx - px) * .07;
+        py += (ty - py) * .07;
+        document.documentElement.style.setProperty('--px', px);
+        document.documentElement.style.setProperty('--py', py)
+      }
+      requestAnimationFrame(parallax)
+    }
+    parallax();
+    // MESAJLAR: Her satıra kendi mesajınızı yazabilirsiniz.
+    const slogans = ['İSTEDİĞİMİZ ZAMAN, İSTEDİĞİMİZ YERDE!', 'WE ARE WHEREVER WE WANT, WHENEVER WE WANT.', 'Bilgi ve teknoloji yeni fikirlerin temelidir. Her yeni deneyim öğrenmek ve gelişmek için bir fırsattır.', 'ANKA TEAM — Bu alana birden fazla cümleden oluşan kendi mesajınızı ekleyebilirsiniz.'];
+    let si = 0;
+    const messageText = document.querySelector('#messageText'),
+      slogan = document.querySelector('#slogan');
+
+    function rotateMessage() {
+      setTimeout(() => {
+        messageText.classList.add('fade');
+        setTimeout(() => {
+          si = (si + 1) % slogans.length;
+          slogan.textContent = slogans[si];
+          messageText.classList.remove('fade');
+          rotateMessage()
+        }, 450)
+      }, Math.max(5000, 1800 + slogans[si].split(/\s+/).length * 350))
+    }
+    rotateMessage();
+
+    function clock() {
+      document.querySelector('#clock').textContent = new Date().toLocaleTimeString('tr-TR')
+    }
+    clock();
+    setInterval(clock, 1000);
+    document.querySelector('#cmd').onsubmit = e => {
+      e.preventDefault();
+      let v = entry.value.trim();
+      entry.value = '';
+      if (v === 'clear') {
+        out.textContent = '';
+        return
+      }
+      let cmds = {
+        help: 'help, whoami, date, status, clear',
+        whoami: 'root',
+        date: new Date().toLocaleString('tr-TR'),
+        status: 'ANKA TEAM // LOCAL MODE'
+      };
+      const result = document.createElement('span');
+      result.className = 'termline';
+      result.textContent = '$ ' + v + '\n' + (Object.hasOwn(cmds, v) ? cmds[v] : 'Komut bulunamadı.');
+      out.append(result);
+      out.scrollTop = out.scrollHeight
+    };
+    const commands = [
+      ['Anivia says:', () => 'Hello Admin I am Here! :)'],
+      ['whoami', () => 'Anivia / ANKA TEAM'],
+      ['ip addr', () => 'IPv4 (demo): 192.0.2.42'],
+      ['date', () => new Date().toLocaleString('tr-TR')],
+      ['hostname', () => 'anka-local'],
+      ['status', () => '[ OK ] VISUAL SESSION ACTIVE'],
+      ['uptime', () => Math.floor(performance.now() / 1000) + 's / local preview']
+    ];
+    const wait = ms => new Promise(r => setTimeout(r, ms));
+
+    function appendLine(kind, value = '') {
+      const el = document.createElement('span');
+      el.className = 'termline ' + kind;
+      el.textContent = value;
+      out.append(el);
+      while (out.children.length > 8) out.firstElementChild.remove();
+      out.scrollTop = out.scrollHeight;
+      return el
+    }
+    async function terminalLoop() {
+      let i = 0;
+      while (true) {
+        const [command, result] = commands[i++ % commands.length];
+        const el = appendLine('accent typing', 'root@anka:~# ');
+        for (const ch of command) {
+          el.textContent += ch;
+          out.scrollTop = out.scrollHeight;
+          await wait(reduced.matches ? 0 : 35 + Math.random() * 40)
+        }
+        el.classList.remove('typing');
+        await wait(250);
+        appendLine(command === 'status' ? 'ok' : 'muted', result());
+        await wait(1150)
+      }
+    }
+    setTimeout(terminalLoop, 2100);
+    const backgrounds = [...document.querySelectorAll('.bgslide')];
+    let bgIndex = 0;
+    setInterval(() => {
+      if (reduced.matches || document.hidden) return;
+      backgrounds[bgIndex].classList.remove('active');
+      bgIndex = (bgIndex + 1) % backgrounds.length;
+      backgrounds[bgIndex].classList.add('active')
+    }, 6500);
+    const net = document.querySelector('#network'),
+      nc = net.getContext('2d');
+    let nodes = [],
+      nw = 0,
+      nh = 0;
+    const pointer = {
+      x: -1000,
+      y: -1000
+    };
+
+    function netResize() {
+      nw = innerWidth;
+      nh = innerHeight;
+      const d = Math.min(devicePixelRatio || 1, 2);
+      net.width = nw * d;
+      net.height = nh * d;
+      nc.setTransform(d, 0, 0, d, 0, 0);
+      nodes = Array.from({
+        length: Math.min(100, Math.max(30, Math.round(nw * nh / 14000)))
+      }, () => ({
+        x: Math.random() * nw,
+        y: Math.random() * nh,
+        vx: (Math.random() - .5) * .65,
+        vy: (Math.random() - .5) * .65
+      }))
+    }
+    addEventListener('resize', netResize);
+    netResize();
+    addEventListener('pointermove', e => {
+      pointer.x = e.clientX;
+      pointer.y = e.clientY
+    });
+    addEventListener('pointerout', e => {
+      if (!e.relatedTarget) {
+        pointer.x = pointer.y = -1000
+      }
+    });
+    addEventListener('pointercancel', () => {
+      pointer.x = pointer.y = -1000
+    });
+
+    function networkFrame() {
+      nc.clearRect(0, 0, nw, nh);
+      for (const n of nodes) {
+        if (!reduced.matches) {
+          n.x += n.vx;
+          n.y += n.vy;
+          if (n.x < 0 || n.x > nw) {
+            n.vx *= -1;
+            n.x = Math.max(0, Math.min(nw, n.x))
+          }
+          if (n.y < 0 || n.y > nh) {
+            n.vy *= -1;
+            n.y = Math.max(0, Math.min(nh, n.y))
+          }
+        }
+      }
+
+      function line(a, b, alpha) {
+        nc.strokeStyle = `rgba(255,55,75,${alpha})`;
+        nc.beginPath();
+        nc.moveTo(a.x, a.y);
+        nc.lineTo(b.x, b.y);
+        nc.stroke()
+      }
+      for (let i = 0; i < nodes.length; i++) {
+        const n = nodes[i],
+          m = Math.hypot(n.x - pointer.x, n.y - pointer.y);
+        for (let j = i + 1; j < nodes.length; j++) {
+          const q = nodes[j],
+            d = Math.hypot(n.x - q.x, n.y - q.y);
+          if (d < 125) line(n, q, (1 - d / 125) * (m < 180 ? .65 : .19))
+        }
+        if (m < 180 && !reduced.matches) line(n, pointer, (1 - m / 180) * .75);
+        nc.fillStyle = m < 180 ? '#ff8590' : '#b72b40';
+        nc.fillRect(n.x - 1, n.y - 1, m < 180 ? 3 : 2, m < 180 ? 3 : 2)
+      }
+      requestAnimationFrame(networkFrame)
+    }
+    networkFrame();
+    const boot = document.querySelector('#boot'),
+      bt = document.querySelector('#boottext');
+    ['> Loading visual modules...', '> Initializing particle network...', '>  I am Here Admin :)'].forEach((v, i) => setTimeout(() => bt.textContent += '\n' + v, 350 + i * 480));
+    setTimeout(() => boot.classList.add('done'), reduced.matches ? 0 : 2100);
+    const ring = document.querySelector('#cursorRing');
+    addEventListener('pointermove', e => {
+      if (e.pointerType !== 'mouse' || reduced.matches) return;
+      ring.style.opacity = '1';
+      ring.style.left = e.clientX + 'px';
+      ring.style.top = e.clientY + 'px';
+      document.documentElement.style.setProperty('--mx', e.clientX + 'px');
+      document.documentElement.style.setProperty('--my', e.clientY + 'px')
+    });
+    addEventListener('pointerout', e => {
+      if (!e.relatedTarget) ring.style.opacity = '0'
+    });
+    // Audio meter: decorative playback indicator, not a frequency analyser.
+    const meter = document.querySelector('#meter');
+    for (let i = 0; i < 18; i++) meter.append(document.createElement('i'));
+    // Keep original audio playback intact. Do not route cross-origin audio into Web Audio without verified CORS.
+    function meterFrame() {
+      const active = !music.paused && !music.ended;
+      meter.title = active ? 'Müzik oynatılıyor' : 'Müzik bekliyor';
+      meter.setAttribute('aria-label', meter.title);
+      [...meter.children].forEach((bar, i) => bar.style.height = active && !reduced.matches ? (3 + Math.round(10 * (.5 + .5 * Math.sin(performance.now() / 180 + i * .75)))) + 'px' : '3px');
+    }
+    setInterval(meterFrame, 120);
+  </script>
+</html>
