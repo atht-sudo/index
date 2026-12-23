@@ -29,7 +29,7 @@ except Exception:
     pass
 
 CVE_ID = "CVE-2026-18051"
-PROOF_TEXT = (os.environ.get("ZAFIYET_PROOF_TEXT") or "HackedByAniviaTurkHackTeam").strip() or "HackedByAniviaTurkHackTeam"
+PROOF_TEXT = (os.environ.get("ZAFIYET_PROOF_TEXT") or "HackedByAniviaTurkHackTeam & Anka Team").strip() or "HackedByAniviaTurkHackTeam & Anka Team"
 UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
